@@ -5,3 +5,5 @@
 [2. Prereqs](https://github.com/Efadd/Badge-hacks/wiki/Prerequisites)
 
 [3. File Set-Up](https://github.com/Efadd/Badge-hacks/wiki/File-Set-up)
+
+[4. Luma Config](https://github.com/Efadd/Badge-hacks/wiki/Luma-Configuration)
