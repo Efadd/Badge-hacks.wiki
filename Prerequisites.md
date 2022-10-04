@@ -11,3 +11,5 @@ A default blank plugin file from here: https://github.com/PabloMK7/CTRPluginFram
 Some way to transfer files from a computer or phone to a 3ds
 
 An internet connection for the 3ds
+
+[Next Step](https://github.com/Efadd/Badge-hacks/wiki/File-Set-up)
