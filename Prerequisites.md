@@ -2,7 +2,7 @@ What will you need to follow this guide:
 
 Nintendo Badge Arcade from the eShop
 
-A hacked 3ds as per https://3ds.hacks.guide
+A hacked 3ds as per [https://3ds.hacks.guide](https://3ds.hacks.guide), we also recommend a fully-charged console to avoid badge loss frustrations on a power loss.
 
 Naquitas' Luma3ds, found either in the Universal Updater or here: https://github.com/Nanquitas/Luma3DS/releases/ (use the latest)
 
