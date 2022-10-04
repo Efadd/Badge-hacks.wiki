@@ -12,4 +12,4 @@ Hit B to close Rosalina, then open the Badge Arcade application.
 
 If you have done everything correctly to this point, the top screen should flash blue during the 3ds splash screen and the text `Plugin ready!` should appear in the lower-right-hand corner of the screen. If not, review the guide steps and the video.
 
-If you're good to continue, let the app do 1st-time stuff if need be, and use up your daily catches so you can get to the main screen where you can see the collection and help desk, then [proceed(Link pending)]
+If you're good to continue, let the app do 1st-time stuff if need be, and use up your daily catches so you can get to the main screen where you can see the collection and help desk, then [proceed](https://github.com/Efadd/Badge-hacks/wiki/Catcher-hacking)
