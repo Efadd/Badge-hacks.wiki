@@ -4,7 +4,7 @@ Once there, use the D-pad to select `( )Enable Game Patching` and hit A if you d
 
 Once game patching is enabled, press the Start button to boot to the 3ds home screen.
 
-Upon reaching the home screen, hold Select and D-pad down and tap the left trigger `L` (Not `ZL` on the consoles with 4 rear buttons)
+Upon reaching the home screen, hold Select and D-pad down and tap the left trigger `L` (Not `ZL` on the consoles with 4 rear buttons) (This is the default command, if you changed it input your own command)
 
 In this menu (the Rosalina menu), make sure the Plugin Loader is `[Enabled]`, 4th option down.
 
