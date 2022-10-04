@@ -12,4 +12,4 @@ Once you run out in the practice catcher, your badges will be counted and for ev
 
 Once in the real catcher, it's recommended to not switch pages yet. Now, open the search menu again, enter how many catches you got from the practice catcher, hit the reset button beside the search button and narrow it down again as above. When you get 2 memory addresses, put in however many attempts you want up to 255, and play away!
 
-When you're done grabbing badges but aren't out of plays, set the memory addresses down to 5 and empty it out. Crashes have been reported on 2 and 1, so 5 is safe. Afterwards, collect your ill-gotten winnings of digital stickers and tell Nintendo to eat it.
+When you're done grabbing badges but aren't out of plays, set the memory addresses down and empty it out. Crashes have been reported on 2 and 1, so 3 is safe. Afterwards, collect your ill-gotten winnings of digital stickers and tell Nintendo to eat it.
