@@ -5,3 +5,5 @@ The Badge Arcade is a freemium piece of software that provides badges for you to
 
 **What will this guide help me do?**
 This guide will walk you through the process of inputting any number of plays into the catchers in Badge Arcade, steps copied from here with additional details from personal experience and discussion in the green-place thread: https://www.youtube.com/watch?v=ujObcJxkC74
+
+[Get Started Here!](https://github.com/Efadd/Badge-hacks/wiki/Prerequisites)
