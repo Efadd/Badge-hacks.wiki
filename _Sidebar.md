@@ -1,1 +1,7 @@
-test
+[0. Home](https://github.com/Efadd/Badge-hacks/wiki)
+
+[1. Getting Started](https://github.com/Efadd/Badge-hacks/wiki/Getting-Started)
+
+[2. Prereqs](https://github.com/Efadd/Badge-hacks/wiki/Prerequisites)
+
+[3. File Set-Up](https://github.com/Efadd/Badge-hacks/wiki/File-Set-up)
