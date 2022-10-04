@@ -1,0 +1,13 @@
+What will you need to follow this guide:
+
+Nintendo Badge Arcade from the eShop
+
+A hacked 3ds as per https://3ds.hacks.guide
+
+Naquitas' Luma3ds, found either in the Universal Updater or here: https://github.com/Nanquitas/Luma3DS/releases/ (use the latest)
+
+A default blank plugin file from here: https://github.com/PabloMK7/CTRPluginFramework-BlankTemplate/releases/ (use the latest)
+
+Some way to transfer files from a computer or phone to a 3ds
+
+An internet connection for the 3ds
