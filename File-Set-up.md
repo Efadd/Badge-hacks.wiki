@@ -14,4 +14,4 @@ Once there, make a folder called `plugins` if it doesn't exist already, then cop
 
 After that, go into the `plugins` folder and rename the `.3gx` you just copied to `default.3gx`
 
-After that, put your SD card in your 3ds and go to the [next page (URL pending)]
+After that, put your SD card in your 3ds and go to the [next page](https://github.com/Efadd/Badge-hacks/wiki/Luma-Configuration)
