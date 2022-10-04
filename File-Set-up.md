@@ -6,7 +6,7 @@ Next, open the SD card root folder (which is just the SD card, where your `Ninte
 
 If you downloaded Naquitas' Luma from the Universal Updater, skip the next step
 
-If you downloaded Naquitas' `boot.firm` from GitHub, then rename the `boot.firm` on your SD card to something else, your choice, and copy the downloaded `boot.firm` onto the root of your SD card.
+> If you downloaded Naquitas' `boot.firm` from GitHub, then rename the `boot.firm` on your SD card to something else, your choice, and copy the downloaded `boot.firm` onto the root of your SD card.
 
 Wherever you got your boot.firm from, next you'll want to go into the `luma` folder of your SD card.
 
