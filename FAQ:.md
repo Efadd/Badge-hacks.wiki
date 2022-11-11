@@ -1,0 +1,1 @@
+**What if I don't see Plugin Loader in the Rosalina menu?** You didn't install the required version of Luma3DS, make sure you grab Naquitas' from the [Prerequisites](https://github.com/Efadd/Badge-hacks/wiki/Prerequisites)page and place it on the root of your SD Card, where you'll find the Nintendo3DS and gm9 folders.
