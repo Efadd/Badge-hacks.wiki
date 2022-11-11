@@ -9,3 +9,5 @@
 [4. Luma Config](https://github.com/Efadd/Badge-hacks/wiki/Luma-Configuration)
 
 [5. Hacking the catcher](https://github.com/Efadd/Badge-hacks/wiki/Catcher-hacking)
+
+[6. FAQ/ what did I do wrong?](https://github.com/Efadd/Badge-hacks/wiki/FAQ:)
